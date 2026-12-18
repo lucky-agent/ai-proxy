@@ -47,10 +47,10 @@ rustls = { version = "0.23", default-features = false, features = [
   "std",
   "tls12",
 ] }
-rquickjs = { version = "0.14" }
+rquickjs = { version = "0.15" }
 sqlite = "0.37.0"
 open = "5"
-windows-sys = { version = "0.61", features = ["Win32_Security_Cryptography"] }
+windows-sys = { version = "0.101", features = ["Win32_Security_Cryptography"] }
 
 [profile.release]
 codegen-units = 1
